@@ -65,7 +65,7 @@
   <li>Then uninstall the app. It stops working once your data is deleted. If you install it again, it starts fresh with a new device ID.</li>
 </ol>
 <p><strong>Copy the ID before you uninstall.</strong> With no accounts, it is the only way we can find your data.</p>
-<p>We delete everything in our database stored under that ID, and ask Firebase to delete your push ID, which can take it up to 180 days. We can't find your Google Analytics data this way, because it isn't linked to your device ID.</p>
+<p>We delete everything stored under that ID in our database. We also ask Google to delete the ID it uses to send you notifications, which can take up to 180 days. Google Analytics data is separate: it isn't linked to your device ID, so we can't tell which data is yours. Google deletes it after a limited time.</p>
 
 <h2>Changes</h2>
 <p>If the app starts to handle data differently, we will update this page and the date at the top.</p>
